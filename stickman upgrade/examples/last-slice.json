@@ -1,0 +1,26 @@
+{
+  "title": "The last slice",
+  "cast": {
+    "leo": { "jacket": "#3f7fc0", "pants": "#3a3f55", "hair": "#2b1a16", "skin": "#e6b083", "hairdo": "crop", "top": "tee", "bottom": "jeans" },
+    "tess": { "jacket": "#e06a5a", "pants": "#4a5a8a", "boots": "#f4efe6", "hair": "#5a2f1c", "skin": "#f0c6a0", "long": true, "hairdo": "pony", "top": "blouse", "bottom": "jeans" },
+    "bo": { "jacket": "#e8a83a", "pants": "#5a6a4a", "hat": "cap", "cap": "#3f8a6a", "hair": "#1d1716", "skin": "#c98f62", "build": "stout", "top": "hoodie", "bottom": "shorts" }
+  },
+  "scenes": [
+    { "place": "street", "camera": { "from": { "zoom": 1.05 }, "to": { "zoom": 1.14 } },
+      "people": [ { "who": "leo", "x": -1.0, "z": -0.7, "facing": 1, "prop": "parcel", "expr": "smile" }, { "who": "tess", "x": 0.62, "z": -0.9, "facing": -1, "expr": "smile" } ],
+      "lines": [
+        { "text": "Leo carried this cake home like it was made of glass.", "do": [ { "who": "leo", "x": -0.38 } ] },
+        { "who": "leo", "text": "Nobody touches the last slice, okay?", "do": [ { "who": "leo", "expr": "stern", "prop": "parcel" }, { "who": "leo", "bubble": "Mine.", "word": 2, "color": "#d6402f" }, { "sound": "pop", "word": 2 }, { "who": "tess", "expr": "sly", "word": 3 } ] } ] },
+    { "place": "dining", "camera": { "from": { "zoom": 1.03 }, "to": { "zoom": 1.14 } },
+      "people": [ { "who": "tess", "x": -0.6, "z": -0.75, "pose": "sit" }, { "who": "bo", "x": 0.6, "z": -0.75, "pose": "sit" } ],
+      "things": [ { "id": "cake-slice", "x": 0, "y": 0.77, "z": 0.05, "w": 0.34 } ],
+      "lines": [
+        { "text": "Everybody at the table said yes.", "do": [ { "sound": "whoosh" }, { "who": "tess", "expr": "smile_closed", "word": 3 } ] },
+        { "who": "bo", "text": "Sure. I don't even like cake.", "do": [ { "who": "bo", "expr": "stern" }, { "who": "bo", "expr": "sly", "look": -1, "word": 5, "after": 0.3 } ] } ] },
+    { "place": "kitchen-night", "camera": { "from": { "zoom": 1.05 }, "to": { "on": "tess", "zoom": 1.35 } },
+      "people": [ { "who": "tess", "x": 0.35, "z": -1.7, "facing": -1, "prop": "hold", "expr": "lick" } ],
+      "lines": [
+        { "text": "But at midnight, the kitchen light was on.", "do": [ { "sound": "crickets", "len": 3 } ] },
+        { "who": "tess", "text": "I was only checking on it!", "gap": 0.5, "do": [ { "sound": "thud" }, { "who": "tess", "expr": "shock", "facing": 0 }, { "who": "tess", "expr": "nervous", "look": 1, "word": 3 }, { "sound": "ding", "word": 5, "after": 0.4 } ] } ] }
+  ]
+}
